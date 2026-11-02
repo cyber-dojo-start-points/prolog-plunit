@@ -1,14 +1,14 @@
 {
-  "display_name": "Prolog 10.1.19, plunit",
+  "display_name": "Prolog 10.1.20, plunit",
   "language": [
     "Prolog",
-    "10.1.19"
+    "10.1.20"
   ],
   "test_framework": [
     "plunit",
     ""
   ],
-  "image_name": "ghcr.io/cyber-dojo-languages/prolog_plunit:07f1eba@sha256:de24f2e0f5639bd5ae01ead2df3182c298e6c145bacb9d2adf280a343c9b1991",
+  "image_name": "ghcr.io/cyber-dojo-languages/prolog_plunit:ac48f7f@sha256:b199571b244b06bd73bc79393e34dbd3f16f09d0a74dd6304537ba2c21bc0f05",
   "visible_filenames": [
     "hiker.pl",
     "hiker.plt",
